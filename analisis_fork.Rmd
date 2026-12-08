@@ -1,0 +1,24 @@
+---
+title: "analisis_fork-Rmd"
+author: "Claudia Frías Cabello"
+date: "2026-12-08"
+output: 
+  github_document:
+    html_preview: FALSE
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Contribución reproducible sobre repositorio forkeado.
+
+```{r}
+library(ggplot2)
+
+mtcars |>
+  ggplot(aes(x = am, y = mpg, colour = am))+
+  geom_boxplot()
+
+```
+
